@@ -15,6 +15,15 @@ a {
 .member1 {
     background-color: #f7efec;
 }
+.member2 {
+    background-color: #ecf2f7;
+}
+.member3 {
+    background-color: #ecf7f5;
+}
+.member4 {
+    background-color: #f3e9f0;
+}
 /* 전체 레이아웃 */
 section {
     margin: auto;
@@ -74,6 +83,30 @@ section {
     border-radius: 24px;
     background: linear-gradient(45deg, #e97e64, #feb9a3);
     box-shadow: 5px 5px 20px rgba(255, 132, 50, 0.5);
+}
+/* 멤버2 더보기 */
+.member2 .btn-veiw {
+    padding: 8px 20px;
+    color: #fff;
+    border-radius: 24px;
+    background: linear-gradient(45deg, #76bae7, #2c9ddf);
+    box-shadow: 5px 5px 20px rgba(50, 190, 255, 0.5);
+}
+/* 멤버2 더보기 */
+.member3 .btn-veiw {
+    padding: 8px 20px;
+    color: #fff;
+    border-radius: 24px;
+    background: linear-gradient(45deg, #76e7c1, #2cdf9a);
+    box-shadow: 5px 5px 20px rgba(50, 255, 77, 0.5);
+}
+/* 멤버2 더보기 */
+.member4 .btn-veiw {
+    padding: 8px 20px;
+    color: #fff;
+    border-radius: 24px;
+    background: linear-gradient(45deg, #e690bb, #e05596);
+    box-shadow: 5px 5px 20px rgba(255, 76, 175, 0.5);
 }
 /* 연락처 영역 */
 .link-contact {
